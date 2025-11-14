@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SUPREME WEBE-histoire</title>
+    <link rel="icon" type="image/png" href="supsupremeimg.jpg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Courier New", Courier, monospace;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-collapse: collapse;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background-color: #e60000;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #ddd;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+
+        .periode {
+            font-weight: bold;
+            color: #e60000;
+        }
+
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            thead tr {
+                display: none;
+            }
+
+            td {
+                position: relative;
+                padding-left: 50%;
+            }
+
+            td:before {
+                position: absolute;
+                left: 15px;
+                width: 45%;
+                padding-right: 10px;
+                white-space: nowrap;
+                font-weight: bold;
+            }
+
+            td:nth-of-type(1):before { content: "Période"; }
+            td:nth-of-type(2):before { content: "Événements Clés"; }
+            td:nth-of-type(3):before { content: "L'ADN de la Marque"; }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html"><img id="supreme-logo" src="Supreme_photo.png" height="80" alt="Supreme Logo"></a>
+    <h1><b>Histoire de <img id="supreme-logo" src="Supreme_Logo.svg.png" height="40" alt="Supreme Logo"></h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Période</th>
+                <th>Événements Clés</th>
+                <th>L'ADN de la Marque</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="periode">1994 : Les Débuts</td>
+                <td>Fondée par James Jebbia à New York, sur Lafayette Street. À l'origine, un petit magasin pour la communauté des skateurs de la ville.</td>
+                <td>Culture Skate (Skateboarding), Underground (souterraine), Authenticité. Le logo rectangulaire rouge et blanc (le "Box Logo") est emblématique dès le départ.</td>
+            </tr>
+            <tr>
+                <td class="periode">Fin des Années 90 - 2000</td>
+                <td>La marque gagne en popularité, notamment au Japon où elle ouvre plusieurs boutiques. Elle s'associe aux cultures hip-hop et punk rock.</td>
+                <td>Rareté et Exclusivité. Jebbia adopte une stratégie de production en quantités très limitées ("drops") pour que la demande dépasse toujours l'offre, créant le buzz.</td>
+            </tr>
+            <tr>
+                <td class="periode">2010s à Aujourd'hui</td>
+                <td>Explosion de la notoriété mondiale. Multiplication des collaborations audacieuses avec des marques de sport (Nike, The North Face), des artistes (Jeff Koons, photographes) et même du luxe (l'iconique collaboration avec Louis Vuitton en 2017).</td>
+                <td>Streetwear Iconique, Statut de Luxe de Rue, Provocation et Audace. Un modèle économique basé sur la rareté qui alimente un marché de la revente important.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
